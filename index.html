@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Favole dal Mondo</title>
+<meta name="claude:search" content="App di geografia in italiano per bambini di 5-7 anni, compagna di una collana di libri da colorare. Si tocca una mappa illustrata dell'Europa, si aprono le schede dei paesi, si colorano le bandiere, si raccolgono timbri in un passaporto e si fanno tre mini-giochi. Colori vivaci e tratto da libro da colorare.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Esplora l'Europa: mappa da toccare, bandiere da colorare, passaporto con i timbri e giochi di geografia per bambini.">
+<meta name="theme-color" content="#5cc0ea">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+<header class="barra">
+  <a class="casa" href="#home" aria-label="Torna all'inizio"><span id="icona-casa"></span><b>Favole dal Mondo</b></a>
+  <button id="btn-lettere" class="tondo" type="button" aria-pressed="false" aria-label="Scrivi tutto in stampatello maiuscolo">Aa</button>
+  <button id="btn-voce" class="tondo" type="button" aria-pressed="true" aria-label="Voce che legge i giochi"></button>
+</header>
+
+<main id="vista" tabindex="-1"><noscript><p class="foglio">Per esplorare la mappa serve JavaScript acceso nel browser.</p></noscript></main>
+
+<nav class="menu" aria-label="Menu principale">
+  <a href="#mappa" data-menu="mappa"></a>
+  <a href="#passaporto" data-menu="passaporto"></a>
+  <a href="#giochi" data-menu="giochi"></a>
+</nav>
+
+<div id="avviso" role="status" aria-live="polite"></div>
+<dialog id="finestra" aria-labelledby="titolo-finestra"></dialog>
+
+<script src="js/dati.js"></script>
+<script src="js/mappa-europa.js"></script>
+<script src="js/disegni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
