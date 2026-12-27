@@ -284,6 +284,10 @@
           const f = p.favole && p.favole[i], ok = f && haTimbro(p, i);
           return `<li aria-label="${f ? f.titolo : "Favola in arrivo"}: ${ok ? "timbro preso" : "timbro da prendere"}">${D.timbro(f && f.copertina, ok, p.colore)}${f ? `<span>${f.titolo}</span>` : ""}</li>`;
         }).join("")}</ul></section>`).join("")}</div>
+      <div class="foglio"><h2>Passaporto a colori da stampare</h2>
+      <p>Scarica gratis il passaporto a colori, stampalo e incolla i timbri ritagliati dai libri!</p>
+      <p><a class="grande giallo" href="passaporti/passaporto-europeo-a-colori.pdf" download>Passaporto Europeo a colori (PDF)</a></p>
+      <p><a class="grande giallo" href="passaporti/passaporto-americano-a-colori.pdf" download>Passaporto Americano a colori (PDF)</a></p></div>
       <p class="fine"><button type="button" class="piccolo" id="azzera">Svuota il passaporto</button></p></section>`;
     ascoltaCodice($("#codice-passaporto"), (p, n) => { viste.passaporto(); mostraTimbri(p, n); });
     $("#azzera").addEventListener("click", () => {
